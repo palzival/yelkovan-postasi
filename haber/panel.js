@@ -62,7 +62,7 @@ function aodCiz(k){var s=new Date(),i=function(n){return(n<10?'0':'')+n},h=i(s.g
   c[0].innerHTML=dik?h+'<br>'+m:h+':'+m;
   c[0].style.cssText='top:'+A.saatY+'cqh;font-size:'+b+'cqw;font-weight:'+A.kalin+';color:'+A.saatRenk+';opacity:'+o;
   var bi=[];if(A.tarih)bi.push(s.toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'short'}));if(A.pil)bi.push('%'+(pil?Math.round(pil.level*100):86));
-  c[1].textContent=bi.join('   ·   ');
+  c[1].textContent=bi.join('     ');
   c[1].style.cssText='white-space:pre;top:calc('+A.saatY+'cqh + '+b*(dik?2.12:1.12)+'cqw);font-size:4cqw;color:'+A.saatRenk+';opacity:'+o*.85;
   c[2].style.cssText='top:'+A.resY+'cqh;opacity:'+o;c[2].firstChild.style.width=A.resG+'cqw'}
 
@@ -94,7 +94,7 @@ function bitir(){if(!sahne)return;sahne.son();sahne.remove();sahne=null;
   acikMi=true}
 function tamCik(){if(document.fullscreenElement)document.exitFullscreen().catch(function(){})}
 document.addEventListener('visibilitychange',function(){
-  if(document.visibilityState==='hidden'){if(sahne&&sahne.giris.tamam){bitir();tamCik()}}
+  if(document.visibilityState==='hidden'){if(sahne){var g=sahne.giris;if(!g.tamam&&g.r!==null&&g.v){g.tamam=true;hazirla(g.kart())}if(g.tamam){bitir();tamCik()}}}
   else if(acikMi){acikMi=false;tamCik();scrollTo(0,0);setTimeout(tamCik,250)}
   else if(sahne)uyanik()});
 addEventListener('popstate',function(){if(sahne)history.pushState({p:1},'',location.href)});
@@ -131,7 +131,7 @@ function panelAc(){if(pan||sahne)return;
   pan=el('<div class="p-panel"><div class="p-ust"><h2>Ayarlar</h2><button data-a="kapat">Kapat</button></div>'
   +'<button class="p-ana" data-a="basla">Gösteriyi başlat</button><div class="p-sira"><button data-a="prova">Prova yap</button></div>'
   +'<h3>Hazırlık</h3><ul class="p-durum"><li>52 fotoğraf telefonda<b data-d="foto"></b></li><li>Tam ekran<b data-d="tam"></b></li><li>Ekranı açık tutma<b data-d="kilit"></b></li><li>Son seçilen kart<b data-d="son"></b></li></ul>'
-  +'<h3>Hareketler (hepsi iki parmakla)</h3><table class="p-tablo"><tr><td>1. Renk: kaydır</td><td>↑ Maça, → Kupa<br>↓ Sinek, ← Karo</td></tr><tr><td>2. Değer: yukarı kaydır</td><td>+5</td></tr><tr><td>Değer: dokun</td><td>+1</td></tr><tr><td>3. Onay: sağa kaydır</td><td>Seçim kaydedilir</td></tr><tr><td>Sil: basılı tut (1 sn)</td><td>Baştan başlar</td></tr></table><p style="font-size:14px;color:#aebabf">As 1, Vale 11, Kız 12, Papaz 13. Örnek: Kupa 7 için sağa kaydır, yukarı kaydır, iki kez dokun, sağa kaydır.</p>'
+  +'<h3>Hareketler (hepsi iki parmakla)</h3><table class="p-tablo"><tr><td>1. Renk: kaydır</td><td>↑ Maça, → Kupa<br>↓ Sinek, ← Karo</td></tr><tr><td>2. Değer: yukarı kaydır</td><td>+5</td></tr><tr><td>Değer: dokun</td><td>+1</td></tr><tr><td>3. Onay: sağa kaydır</td><td>Unutursan ekran kapanınca kendiliğinden kaydedilir</td></tr><tr><td>Sil: basılı tut (1 sn)</td><td>Baştan başlar</td></tr></table><p style="font-size:14px;color:#aebabf">As 1, Vale 11, Kız 12, Papaz 13. Örnek: Kupa 7 için sağa kaydır, yukarı kaydır, iki kez dokun, sağa kaydır.</p>'
   +'<h3>Her zaman açık ekran</h3><div class="p-ayar"><div>'
   +'<label>Kendi görselin<input type="file" accept="image/*"></label><label><button data-a="kaktus">Hazır kaktüse dön</button></label>'
   +sec('duzen','Saat düzeni',[['yatay','Yatay (21:45)'],['dikey','Alt alta']])+kay('saatY','Saatin yüksekliği',3,80)+kay('saatB','Saatin boyutu',8,45)+sec('kalin','Saatin kalınlığı',[[100,'Çok ince'],[300,'İnce'],[400,'Normal'],[500,'Orta'],[700,'Kalın']])
