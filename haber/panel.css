@@ -1,0 +1,47 @@
+.p-panel,.p-prova,.p-sahne{position:fixed;inset:0;z-index:1000}
+.p-panel{overflow-y:auto;overscroll-behavior:contain;background:#14181b;color:#e8ecee;font:16px/1.5 Roboto,system-ui,sans-serif;padding:18px 16px 48px}
+.p-panel>*{max-width:560px;margin-left:auto;margin-right:auto}
+.p-panel h2{font-size:21px;margin:0}
+.p-panel h3{font-size:16px;margin:26px auto 8px;color:#9fd0d4}
+.p-ust{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.p-panel button,.p-prova button{font:600 16px/1.2 inherit;font-family:inherit;border:0;border-radius:10px;padding:13px 16px;background:#2a3237;color:#fff;min-height:46px}
+.p-panel button.p-ana{display:block;width:100%;background:#17808a;font-size:19px;padding:18px;margin-bottom:10px}
+.p-sira{display:flex;gap:10px;flex-wrap:wrap}.p-sira button{flex:1}
+.p-durum{list-style:none;padding:0;margin:0 auto;font-size:15px}
+.p-durum li{padding:7px 0;border-bottom:1px solid #283035;display:flex;justify-content:space-between;gap:12px}
+.p-durum b{font-weight:500;color:#8fdc9a;text-align:right}.p-durum b.k{color:#ffb089}
+.p-tablo{width:100%;border-collapse:collapse;font-size:15px}
+.p-tablo td{padding:7px 8px 7px 0;border-bottom:1px solid #283035;vertical-align:top}
+.p-tablo td:first-child{color:#aebabf;width:56%}
+.p-ayar{display:grid;grid-template-columns:1fr 150px;gap:14px;align-items:start}
+.p-ayar label{display:block;font-size:14px;margin-bottom:11px;color:#c6d0d4}
+.p-ayar input[type=range]{width:100%;height:28px;margin:0;display:block;accent-color:#2aa3ae}
+.p-ayar select{width:100%;padding:9px;border-radius:8px;border:1px solid #39444a;background:#20272b;color:#fff;font:inherit}
+.p-ayar input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;margin-right:8px;accent-color:#2aa3ae}
+.p-ayar input[type=file]{width:100%;font-size:13px;margin-top:5px}
+.p-tel{position:sticky;top:10px;width:150px;aspect-ratio:1220/2712;background:#000;border:3px solid #3a444a;border-radius:18px;overflow:hidden}
+.aod{position:absolute;inset:0;container-type:size;background:#000;color:#fff;overflow:hidden;font-family:Roboto,"MiSans",system-ui,sans-serif}
+.aod>div{position:absolute;left:0;right:0;text-align:center}
+.aod .sa{line-height:1.02;font-variant-numeric:tabular-nums}
+.aod .bi{line-height:1.5}
+.aod img,.aod .kak svg{display:block;margin:auto;height:auto}
+.p-kilit,.p-kilit body{overflow:hidden!important;overscroll-behavior:none;background:#000!important}
+.p-sahne{height:100lvh;background:#000;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:none;z-index:2000}
+.p-sahne .aod{opacity:0;visibility:hidden;transition:opacity .55s ease,visibility 0s .55s;pointer-events:none}
+.p-sahne .aod.v{opacity:1;visibility:visible;transition:opacity .22s ease}
+.p-prova{background:#0c0f11;color:#e8ecee;font:16px/1.45 Roboto,system-ui,sans-serif;display:flex;flex-direction:column}
+.p-prova .cb{display:flex;gap:8px;padding:12px}.p-prova .cb button{flex:1;padding:11px 6px;font-size:14px}
+.p-alan{flex:1;position:relative;touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden;border-top:1px solid #273035;padding:12px 18px}
+.p-alan>*{pointer-events:none}
+.p-hedef{font-size:15px;color:#aebabf}.p-hedef b{display:block;font-size:34px;line-height:1.25;color:#fff}
+.kz{color:#ff6b6b!important}
+.p-gir{display:flex;gap:10px;margin:12px 0}.p-gir div{flex:1;background:#1a2024;border-radius:10px;padding:9px 12px;font-size:13px;color:#aebabf}
+.p-gir b{display:block;font-size:25px;color:#fff;min-height:38px}
+.p-gir div.on{outline:2px solid #2aa3ae}
+.p-ipucu{font-size:15px;color:#c6d0d4;white-space:pre-line}
+.p-son{font-size:18px;font-weight:600;margin:12px 0;min-height:54px}
+.p-son.ok{color:#8fdc9a}.p-son.no{color:#ffb089}
+.p-alan img{width:62%;border-radius:8px;display:block}
+.p-alan.kara>*:not(.p-nokta){visibility:hidden}.p-alan.kara{background:#000}
+.p-nokta{position:absolute;width:74px;height:74px;margin:-37px;border-radius:50%;border:2px solid #2aa3ae;background:#2aa3ae44}
+.p-alan.kara .p-nokta{display:none}
